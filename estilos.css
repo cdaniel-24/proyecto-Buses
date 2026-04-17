@@ -1,0 +1,29 @@
+.asiento{
+    width: 60px;
+    height: 20px;
+    background-color: green;
+}
+
+
+.bus {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fila {
+    display: grid;
+    grid-template-columns: repeat(2, 60px) 40px repeat(2, 60px); /* 2 columnas, 60px asientos */
+    gap: 10px;
+    align-items: center;
+}
+
+.pasillo {
+    width: 40px;
+}
+
+button {
+    width: 60px;
+    height: 20px;
+}
+

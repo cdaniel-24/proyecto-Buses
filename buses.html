@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus</title>
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+    <h1>Registro de Usuarios a un bus</h1>
+    <input id="nom" type="text" placeholder="nombre">
+    <button id="boton" onclick="Aceptar()">Aceptar</button>
+    <br><br>
+    <form onsubmit="Puestos(event)">
+
+        <div class="bus">
+
+            <!-- Fila 1 -->
+            <div class="fila">
+                <button id="asiento1" class="asiento" type="submit" value="1">1</button> 
+                <button id="asiento2" class="asiento" type="submit" value="2">2</button>
+
+                <div class="pasillo"></div>
+
+                <button id="asiento3" class="asiento" type="submit" value="3">3</button> 
+                <button id="asiento4" class="asiento" type="submit" value="4">4</button> 
+            </div>
+
+            <!-- Fila 2 -->
+            <div class="fila">
+                <button id="asiento5" class="asiento" type="submit" value="5">5</button> 
+                <button id="asiento6" class="asiento" type="submit" value="6">6</button>
+
+                <div class="pasillo"></div>
+
+                <button id="asiento7" class="asiento" type="submit" value="7">7</button> 
+                <button id="asiento8" class="asiento" type="submit" value="8">8</button> 
+            </div>
+
+            <!-- Fila 3 -->
+            <div class="fila">
+                <button id="asiento9" class="asiento" type="submit" value="9">9</button> 
+                <button id="asiento10" class="asiento" type="submit" value="10">10</button>
+
+                <div class="pasillo"></div>
+
+                <button id="asiento11" class="asiento" type="submit" value="11">11</button> 
+                <button id="asiento12" class="asiento" type="submit" value="12">12</button> 
+            </div>
+        </div>
+    </form>
+    <script src="./buses.js"></script>
+</body>
+</html>
